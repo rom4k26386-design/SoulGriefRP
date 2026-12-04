@@ -1,0 +1,116 @@
+{
+  "providers": [
+    {
+      "type": "ttf",
+      "file": "minecraft:headsanywhere.ttf",
+      "shift": [ 0, 2 ],
+      "size": 11.0,
+      "oversample": 2.0,
+      "skip": ""
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/logo.png",
+      "ascent": 0,
+      "height": 48,
+      "chars": [
+        "\u1C1C"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/user.png",
+      "ascent": 7,
+      "chars": [
+        "\u26C4"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/rmb.png",
+      "ascent": 7,
+      "chars": [
+        "\u099C"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/logo.png",
+      "ascent": 0,
+      "height": 56,
+      "chars": [
+        "\u0298"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:menu/server.png",
+      "ascent": 23,
+      "height": 256,
+      "chars": [ "\u09E8" ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:prefix/druid.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "\u1D7A"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:prefix/mage.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "\u14BA"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:prefix/necromant.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "\u1486"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:prefix/warlock.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "\u1661"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:prefix/wizard.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        "\u1900"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "space:font/space_split.png",
+      "ascent": -32768,
+      "height": -10,
+      "chars": [
+        "\uF808"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "space:font/space_split.png",
+      "ascent": -32768,
+      "height": -4,
+      "chars": [
+        "\uF802"
+      ]
+    }
+  ]
+}
